@@ -1,0 +1,148 @@
+.f02-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Gap below the header */
+.f02-ghost-body {
+    width: 1200px;
+    margin-top: 50px;
+    background: transparent;
+}
+
+.f02-section-header {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.f02-intro-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.f02-inline-input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 250px;
+    text-align: center;
+    background: transparent;
+}
+
+/* Table Structure */
+.f02-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-bottom: 40px;
+}
+
+.f02-table th, .f02-table td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+
+.f02-table th {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* Signature Grid */
+.f02-signature-row {
+    display: flex;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.f02-sig-cell {
+    flex: 1;
+    border-right: 1px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.f02-sig-cell:last-child {
+    border-right: none;
+}
+
+.f02-sig-cell label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Invisible Inputs */
+.f02-invisible-input {
+    width: 100%;
+    border: none !important;
+    background: transparent !important;
+    outline: none !important;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+/* Footer alignment */
+.f02-footer-outside {
+    width: 1200px;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.f02-amharic {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.f02-english {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+/* Using #id to force these styles to work */
+#f02-unique-container .f02-main-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+#f02-unique-container .f02-sig-box {
+    flex: 1;
+    border-right: 1px solid black;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+#f02-unique-container .f02-sig-box label {
+    font-weight: bold;
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+#f02-unique-container .f02-footer-bottom {
+    width: 1200px;
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 20px;
+}
+
+/* Ensure invisible inputs stay invisible even on focus */
+#f02-unique-container input:focus, 
+#f02-unique-container textarea:focus {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
